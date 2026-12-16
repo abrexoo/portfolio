@@ -1,0 +1,449 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+    background-color: rgb(49, 21, 2);
+    /* background: url('../0c49d6a768dee5d9e644ebf26da74b6a.jpg') no-repeat;
+    background-size: cover; */
+}
+
+.page-section {
+  width: 100%;
+  min-height: 100vh; /* Makes every section at least full screen height */
+}
+
+#portfolio{
+    display: grid;
+    place-items:center;
+    background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 88.83%);
+    /* background: url(Sunlit\ Morning\ Sunflower\ Hillside.png) no-repeat; */
+}
+
+#home{
+background: linear-gradient(180deg, #FF7512 8.65%, #DA6E20 46.83%, #4F2A0F 114.18%);
+/* background: url(clouds.jpg) no-repeat; */
+background-size: cover;
+}
+
+.hero-sec {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.role-tagline {
+  align-self: flex-end;
+  text-align: right;
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  padding-right: 100px;
+  padding-top: 130px;
+  color: rgba(255, 240, 218, 0.9);
+}
+
+/* Lower-left name container */
+.name-block {
+  align-self: flex-start;  
+  padding-left: 150px;  
+  padding-bottom: 120px;
+}
+
+.greeting {
+  display: block;
+  font-family:'skrapbook';
+  font-size: 40px;
+  color: #FFF0DA;
+  margin-bottom: 8px;
+  padding-left: 6px;
+}
+
+.full-name {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: clamp(3rem, 7.5vw, 6.8rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.first-name {
+  color: #FFF6EA;
+}
+
+.last-name {
+  color: #b6daff;
+}
+
+#about{
+/* background: linear-gradient(180deg, #097391 8.65%, #056386 46.83%, #076389 114.18%); */
+background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 88.83%);
+}
+
+.about-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Upper-right Education block */
+.education-block {
+  align-self: flex-end;
+  padding-left: 6px;
+  padding-right: 180px;
+  padding-top: 120px;
+}
+
+.education-block h3 {
+  font-weight: 700;
+  font-size: clamp(1.3rem, 2vw, 1.75rem);
+  color: #FFF6EA;
+  margin-bottom: 8px;
+}
+
+.education-block p {
+  font-weight: 400;
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  line-height: 1.5;
+  color: rgba(255, 240, 218, 0.9);
+  margin-bottom: 14px;
+}
+
+/* Lower-left About Me block */
+.about-block {
+  align-self: flex-start;
+  padding-left: 200px;
+  padding-bottom: 120px;
+}
+
+.about-block h2 {
+  font-weight: 800;
+  font-size: clamp(2.8rem, 5.5vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #FFF6EA;
+  margin-bottom: 18px;
+}
+
+.about-block .me-dark {
+  color: #5d3207;
+}
+
+.about-block p {
+  font-weight: 400;
+  font-size: clamp(0.95rem, 1.1vw, 1.1rem);
+  line-height: 1.6;
+  color: rgba(255, 240, 218, 0.92);
+  margin-bottom: 18px;
+}
+
+#skills{
+background: linear-gradient(180deg, #FF7512 0%, #703912 30.19%, #221308 114.18%);
+}
+
+.skills-section {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  align-items: center;
+}
+
+.skill-card{
+  font-family: poppins;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.skill-card:hover{
+  transform: scale(1.08); /* Increases size by 8% on hover */
+  background: rgba(255, 255, 255, 0.32);
+}
+
+/* Left: "SKILLS & TOOLS" image placeholder */
+.skills-title {
+  display: grid;
+  align-self: flex-start;
+  padding-left: 300px;
+  padding-top: 100px;
+  size: 600px;
+}
+
+.skills-title img {
+  width: 100%;
+  max-width: 500px; /* Change this value (e.g., 150px to 320px) to scale the image */
+  height: auto;     /* Keeps the original proportions without stretching */
+}
+
+/* Right: 3x3 Grid of 9 rounded square cards */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px;
+  width: 100%;
+  max-width: 600px; /* Lower this (e.g., 340px–380px) to make the cards smaller */
+  justify-self: flex-end; 
+  padding-right: 100px;/* Keeps the smaller 3x3 grid centered in its column */
+}
+
+.skill-card {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1; /* Keeps every card a clean square */
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(20px);
+}
+
+.skill-card img {
+  width: 55%;
+  height: 55%;
+  object-fit: contain;
+}
+
+#projects{
+background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 88.83%);
+}
+
+.projects-section {
+  display: grid;
+  place-items: center; /* Clears your fixed left sidebar */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Outer rounded border box */
+.projects-frame {
+  width: 100%;
+  max-width: 920px;
+  border: 5px solid #8C3B0B;
+  border-radius: 20px;
+  padding: clamp(24px, 4vw, 44px);
+}
+
+/* "Projects" title sitting inside the top-left border cutout */
+.projects-title {
+  font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #5C2204; /* Deep dark brown matching your mockup */
+  padding: 0 14px; /* Creates the clean gap around the text in the border line */
+}
+
+/* 3 Project cards row */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(16px, 3vw, 32px);
+}
+
+.project-card {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(20px);
+  overflow: hidden;
+  transition: transform 0.28s ease, background 0.28s ease;
+}
+
+.project-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Pop-out effect on hover */
+.project-card:hover {
+  transform: translateY(-8px) scale(1.06);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+#contact{
+  /* background: url(Moonlit\ Sunflowers\ Beneath\ Blue\ Clouds-4.png) no-repeat; */
+  background-color: #4F2A0F;
+}
+
+.contact-section {
+  display: grid;
+  place-items: center;/* Deep warm brown background from your mockup */
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-wrapper {
+  width: 100%;
+  max-width: 860px;
+}
+
+/* Large two-tone heading */
+.contact-heading {
+  font-size: clamp(3.5rem, 9.5vw, 8.2rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  text-align: center;
+}
+
+.contact-light {
+  color: #FCE6D2; /* Warm cream */
+}
+
+.contact-peach {
+  color: #FFC39B; /* Soft peach */
+}
+
+/* Frosted glass card overlapping the heading */
+.contact-card {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: auto 1.2fr 1fr;
+  align-items: center;
+  gap: clamp(20px, 3vw, 36px);
+  max-width: 720px;
+  margin: -26px auto 18px; /* Overlaps bottom of "Contact Me" for the glass blur */
+  padding: clamp(24px, 4vw, 36px);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 224, 198, 0.28);
+  background: rgba(133, 88, 60, 0.245);
+  backdrop-filter: blur(6px);
+}
+
+/* Vertical cream accent bar inside the left of the card */
+.card-bar {
+  width: 6px;
+  height: 100%;
+  min-height: 180px;
+  background: #FCE6D2;
+  border-radius: 4px;
+}
+
+/* Form inputs & pill submit button */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(252, 230, 210, 0.45);
+  background: rgba(95, 43, 12, 0.45);
+  color: #FFF6EA;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: none;
+  outline: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(252, 230, 210, 0.55);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #FF8128;
+}
+
+.contact-form button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 50px;
+  background: #FF8128;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.contact-form button:hover {
+  transform: scale(1.03);
+  background: #FF9143;
+}
+
+/* Right side CTA text */
+.card-cta {
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: #FFF6EA;
+  padding-left: 40px;
+}
+
+/* Bottom social links row */
+.social-links {
+  display: flex;
+  gap: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.social-links a {
+  color: #FFF6EA;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+
+
+/* .contact{
+    transform: translateX(10%);
+}
+
+.contact-me-text{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    letter-spacing: -6%;
+    font-size: 1000%;
+    color: rgb(255, 240, 218);
+}
+
+.contact-me-text .me{
+    color: #FFD0AE;
+} */
+
+.nav-links {
+  position: fixed;
+  left: 40px;                 /* Distance from the left edge */
+  top: 50%;                   /* Moves top edge to vertical center */
+  transform: translateY(-50%);/* Pulls it up by half its own height for exact centering */
+  list-style: none;
+  z-index: 100;               /* Keeps links clickable above other elements */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;                  /* Clean spacing instead of large margins */
+}
+
+.nav-links li a {
+  display: inline-block;      /* Allows padding and border-radius to render properly */
+  padding: 10px 10px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(30px);
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.nav-links li a:hover{
+  width: 70px;
+}
+
+.card-over-text{
+
+}

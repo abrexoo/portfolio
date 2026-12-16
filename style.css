@@ -1,0 +1,419 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f5f5;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: white;
+    overflow: hidden;
+}
+
+/* Main background */
+
+.content {
+    position: relative;
+    margin-left: 16.5%;
+    min-height: 100vh;
+
+    background-image: url("assets/main-pattern.svg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Left sidebar */
+
+.sidebar {
+    position: absolute;
+    z-index: 5;
+    left: 3%;
+    top: 0;
+    bottom: 3%;
+
+    width: 14%;
+
+    background-color: #2164e9;
+    background-image: url("assets/sidebar-pattern.svg");
+    background-size: cover;
+
+    border-right: 12px solid #d000d9;
+    border-radius: 0 0 75px 0;
+}
+
+/* Background outlined text */
+
+.outline-text {
+    position: absolute;
+    top: 8%;
+    left: 7%;
+
+    font-size: clamp(100px, 17vw, 240px);
+    font-weight: 900;
+
+    color: transparent;
+    -webkit-text-stroke: 1px #efcce9;
+
+    opacity: 0.65;
+}
+
+/* Main HELLO heading */
+
+.hello {
+    position: absolute;
+    top: 35%;
+    left: 7%;
+
+    font-size: clamp(90px, 17vw, 240px);
+    font-weight: 900;
+    line-height: 1;
+
+    background: linear-gradient(
+        180deg,
+        #d58df4,
+        #6635df 65%,
+        #3657d9
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(2px 5px 2px #77777755);
+}
+
+/* Handwritten there */
+
+.there {
+    position: absolute;
+    z-index: 3;
+
+    top: 54%;
+    left: 54%;
+
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(65px, 10vw, 140px);
+    font-weight: 700;
+
+    color: #d000d9;
+    transform: rotate(-5deg);
+}
+
+/* Circle decoration */
+
+.circle-decoration {
+    position: absolute;
+    top: 12%;
+    right: 7%;
+
+    width: 170px;
+    height: 170px;
+
+    border: 1px solid #eac8e8;
+    border-radius: 50%;
+}
+
+.circle-decoration span {
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    left: 50%;
+
+    background: #d9dafa;
+}
+
+.circle-decoration::after {
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 2px;
+    top: 50%;
+
+    background: #d9dafa;
+}
+
+/* Top-right blue corner */
+
+.corner-decoration {
+    position: absolute;
+    right: 0;
+    top: 0;
+
+    width: 85px;
+    height: 85px;
+
+    background: #75a2f5;
+    border-radius: 0 0 0 100%;
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 12%;
+        left: 0;
+        border-right-width: 6px;
+    }
+
+    .content {
+        margin-left: 13%;
+    }
+
+    .hello {
+        left: 4%;
+        top: 38%;
+    }
+
+    .there {
+        left: 35%;
+        top: 55%;
+    }
+
+    .circle-decoration {
+        width: 90px;
+        height: 90px;
+    }
+
+}
+
+
+/* ==========================
+   PAGE 2 - SKILLS AND TOOLS
+========================== */
+
+.skills-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: 90px 180px 1fr 190px;
+    align-items: center;
+    gap: 15px;
+
+    padding: 35px 4%;
+
+    background: linear-gradient(
+        110deg,
+        #d3e5ff,
+        #a1caff,
+        #328af5
+    );
+}
+
+/* LEFT NAVIGATION */
+
+.side-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    align-items: center;
+}
+
+.side-navigation a {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    background: #ffffff66;
+    color: white;
+
+    font-size: 24px;
+    text-decoration: none;
+
+    box-shadow: 0 5px 12px #5278aa33;
+}
+
+/* SKILL CARDS */
+
+.left-skills,
+.right-tools {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.skill-card {
+    position: relative;
+    min-height: 175px;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border-radius: 22px;
+    background: #ffffff55;
+
+    box-shadow: 0 10px 20px #467ab322;
+    backdrop-filter: blur(10px);
+}
+
+.skill-card img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-top: 12px;
+}
+
+.skill-card h3 {
+    align-self: flex-start;
+    font-size: 14px;
+}
+
+.skill-card p {
+    color: #8c9eb6;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* CARD TITLES */
+
+.css-title { color: #2685e9; }
+.html-title { color: #e45d35; }
+.js-title { color: #e9d72c; }
+.illustrator-title { color: #ff9c00; }
+.figma-title { color: #bd4dff; }
+
+/* CENTER AREA */
+
+.skills-center {
+    position: relative;
+    min-height: 520px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.empty-card {
+    position: absolute;
+    left: 0;
+
+    width: 170px;
+    height: 175px;
+
+    border-radius: 22px;
+    background: #ffffff44;
+
+    box-shadow: 0 10px 20px #467ab322;
+}
+
+.card-one { top: 8%; }
+.card-two { bottom: 8%; }
+
+/* MAIN HEADING */
+
+.skills-heading {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(45px, 7vw, 100px);
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -5px;
+
+    color: #1769d9;
+    text-shadow: 3px 5px 3px #174b9b55;
+}
+
+.skills-heading span {
+    color: #d000d9;
+    margin-top: 12px;
+}
+
+/* DESCRIPTION */
+
+.skills-description {
+    position: absolute;
+    bottom: 5%;
+    right: 8%;
+
+    text-align: right;
+    color: white;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* SMALL LABELS */
+
+.page-label {
+    position: absolute;
+    top: 5%;
+    right: 6%;
+    color: white;
+}
+
+.bottom-label {
+    position: absolute;
+    bottom: 3%;
+    left: 10%;
+    color: #1769d9;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .skills-page {
+        grid-template-columns: 55px 1fr;
+        padding: 30px 15px;
+        gap: 12px;
+    }
+
+    .side-navigation {
+        grid-column: 1;
+        grid-row: 1 / 4;
+    }
+
+    .left-skills,
+    .right-tools {
+        grid-column: 2;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-center {
+        grid-column: 2;
+        min-height: 250px;
+    }
+
+    .empty-card {
+        display: none;
+    }
+
+    .skills-heading {
+        font-size: 55px;
+    }
+
+    .skills-description {
+        position: relative;
+        grid-column: 2;
+        bottom: auto;
+        right: auto;
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .skill-card {
+        min-height: 140px;
+    }
+
+}
