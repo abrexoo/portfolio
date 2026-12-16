@@ -29,10 +29,12 @@ background-size: cover;
 
 .hero-sec {
   display: grid;
+  grid-template-columns: 1fr auto;
   align-content: space-between;
 }
 
 .role-tagline {
+  grid-column: 1 / -1;
   justify-self: end;
   text-align: right;
   font-family: 'Poppins', sans-serif;
@@ -43,11 +45,27 @@ background-size: cover;
 }
 
 .name-block {
+  grid-column: 1;
   display: grid;
   gap: 8px;
   justify-self: start;
+  align-self: end;
   padding-left: 150px;
   padding-bottom: 120px;
+}
+
+.avatar {
+  grid-column: 2;
+  justify-self: end;
+  align-self: end;
+  padding-right: 100px;
+  padding-bottom: 120px;
+}
+
+.avatar img {
+  display: block;
+  width: clamp(160px, 18vw, 270px);
+  height: auto;
 }
 
 .greeting {
@@ -70,7 +88,7 @@ background-size: cover;
 }
 
 .last-name {
-  color: #b6daff;
+  color: #ffdfc8;
 }
 
 #about{
@@ -142,7 +160,13 @@ background: linear-gradient(180deg, #FF7512 0%, #703912 30.19%, #221308 114.18%)
   align-items: center;
 }
 
-.skill-card{
+.skill-card {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(20px);
   font-family: poppins;
   font-weight: 500;
   color: #ffffff;
@@ -155,10 +179,9 @@ background: linear-gradient(180deg, #FF7512 0%, #703912 30.19%, #221308 114.18%)
 
 .skills-title {
   display: grid;
-  align-self: flex-start;
+  align-self: start;
   padding-left: 300px;
   padding-top: 100px;
-  size: 600px;
 }
 
 .skills-title img {
@@ -173,17 +196,8 @@ background: linear-gradient(180deg, #FF7512 0%, #703912 30.19%, #221308 114.18%)
   gap: 45px;
   width: 100%;
   max-width: 600px;
-  justify-self: flex-end; 
+  justify-self: end;
   padding-right: 100px;
-}
-
-.skill-card {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1 / 1;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.22);
-  backdrop-filter: blur(20px);
 }
 
 .skill-card img {
@@ -303,8 +317,7 @@ background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 8
 }
 
 .contact-form {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: 16px;
 }
 
@@ -360,7 +373,9 @@ background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 8
 }
 
 .social-links {
-  display: flex;
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: start;
   gap: 24px;
   max-width: 720px;
   margin: 0 auto;
@@ -386,8 +401,7 @@ background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 8
   transform: translateY(-50%);
   list-style: none;
   z-index: 100;
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: 24px;
 }
 
