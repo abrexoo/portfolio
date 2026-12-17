@@ -37,11 +37,12 @@ background-size: cover;
   grid-column: 1 / -1;
   justify-self: end;
   text-align: right;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins';
+  font-weight: 500;
   font-size: 24px;
   padding-right: 100px;
   padding-top: 130px;
-  color: rgba(255, 240, 218, 0.9);
+  color: rgba(255, 255, 255, 0.664);
 }
 
 .name-block {
@@ -84,11 +85,11 @@ background-size: cover;
 }
 
 .first-name {
-  color: #FFF6EA;
+  color: #ffffff;
 }
 
 .last-name {
-  color: #ffdfc8;
+  color: #ffebdd;
 }
 
 #about{
@@ -110,13 +111,13 @@ background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 8
 
 .education-block h3 {
   font-weight: 700;
-  font-size: clamp(1.3rem, 2vw, 1.75rem);
-  color: #FFF6EA;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  color: #ffffff;
   margin-bottom: 8px;
 }
 
 .education-block p {
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(1rem, 1.3vw, 1.4rem);
   line-height: 1.5;
   color: rgba(255, 240, 218, 0.9);
@@ -143,10 +144,10 @@ background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 8
 }
 
 .about-block p {
-  font-weight: 700;
+  font-weight: 500;
   font-size: clamp(1rem, 1.3vw, 1.4rem);
   line-height: 1.6;
-  color: rgba(255, 240, 218, 0.92);
+  color: rgba(255, 255, 255, 0.759);
   margin-bottom: 18px;
 }
 
@@ -253,7 +254,7 @@ background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 8
 .project-card img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .project-card:hover {
