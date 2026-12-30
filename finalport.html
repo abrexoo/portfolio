@@ -41,8 +41,8 @@
 
       <section id="home" class="page-section hero-sec">
         <p class="role-tagline">
-          full-stack web developer, designer<br />
-          and a software developer
+          full-stack web developer,<br />
+          UI/UX designer
         </p>
 
         <div class="name-block">
@@ -62,7 +62,7 @@
         <div class="education-block">
           <h3>Education</h3>
           <p>
-            3rd year <strong>Software engineer</strong> student at<br />
+            3rd year <strong>Software engineering Bcs</strong> student at<br />
             <strong>Bahirdar university, Ethiopia</strong>
           </p>
           <p class="designer-note">Self-thought <strong>designer</strong></p>
@@ -154,11 +154,7 @@
           <div class="contact-card">
             <div class="card-bar"></div>
 
-            <form
-              class="contact-form"
-              action="https://formsubmit.co/3fdbc334343c534e117e7375c611f193 "
-              method="POST"
-            >
+            <form class="contact-form" action="contact.php" method="POST">
               <input
                 type="email"
                 name="email"
@@ -189,6 +185,53 @@
         </div>
       </section>
     </div>
-    <script></script>
+    <script>
+      const contactForm = document.querySelector(".contact-form");
+
+      function showNotification(text, isError = false) {
+        const toast = document.createElement("div");
+        toast.textContent = text;
+        Object.assign(toast.style, {
+          position: "fixed",
+          bottom: "24px",
+          left: "50%",
+          transform: "translateX(-50%)",
+          padding: "14px 28px",
+          borderRadius: "50px",
+          background: isError
+            ? "rgba(192, 57, 43, 0.85)"
+            : "rgba(255, 129, 40, 0.8)",
+          color: "#fff",
+          fontFamily: "sans-serif",
+          fontSize: "15px",
+          fontWeight: "600",
+          boxShadow: "0 6px 18px rgba(0, 0, 0, 0.25)",
+          zIndex: "9999",
+        });
+        document.body.appendChild(toast);
+        setTimeout(() => toast.remove(), 3500);
+      }
+
+      contactForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        try {
+          const res = await fetch("contact.php", {
+            method: "POST",
+            body: new FormData(contactForm),
+          });
+          const text = (await res.text()).trim();
+          if (res.ok && text === "Message sent!") {
+            contactForm.reset();
+            showNotification("Message sent!");
+          } else if (text.includes("<?php")) {
+            showNotification("Open via MAMP (http://localhost/...), not Live Server/file.", true);
+          } else {
+            showNotification(text || "Could not send message.", true);
+          }
+        } catch {
+          showNotification("Could not send message.", true);
+        }
+      });
+    </script>
   </body>
 </html>

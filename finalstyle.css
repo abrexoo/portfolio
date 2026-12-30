@@ -252,8 +252,8 @@ background: linear-gradient(251.93deg, #FF8128 17.19%, #FF9143 51.58%, #FF720D 8
 }
 
 .project-card img {
-  width: 100%;
-  height: 100%;
+  width: 80%;
+  height: 80%;
   object-fit: contain;
 }
 
